@@ -1,4 +1,4 @@
-# teaching-Power BI
+<img width="1446" height="123" alt="image" src="https://github.com/user-attachments/assets/5f63a3a5-d470-4af5-887f-608899b1846c" /># teaching-Power BI
 
 提供 Microsoft Power BI 免費視覺化軟體教學
 
@@ -58,9 +58,15 @@
 
   + csv: https://github.com/rwepa/teaching-powerbi/blob/main/小明花店近三年訂單資料_2000筆-刪除頂端列.csv
 
-## 第7章 Power Pivot 關聯式模型
+## 第7章 Power Query - 取消樞紐分析行 (Unpivot Columns／取消樞紐欄位)
 
-## 第8章 DAX (Data Analysis Expressions) 語言應用: 包括IF()、COUNTROWS()、FILTER()、CALCULATE()函數
+  + pdf:
+  
+  + csv:
 
-## 第9章 CALCULATE 函數應用
+## 第8章 Power Pivot 關聯式模型
+
+## 第9章 DAX (Data Analysis Expressions) 語言應用: 包括IF()、COUNTROWS()、FILTER()、CALCULATE()函數
+
+## 第10章 CALCULATE 函數應用
 
