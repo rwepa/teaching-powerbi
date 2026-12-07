@@ -1,4 +1,4 @@
-<img width="1446" height="123" alt="image" src="https://github.com/user-attachments/assets/5f63a3a5-d470-4af5-887f-608899b1846c" /># teaching-Power BI
+# teaching-Power BI
 
 提供 Microsoft Power BI 免費視覺化軟體教學
 
