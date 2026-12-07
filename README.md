@@ -62,7 +62,7 @@
 
   + pdf:
   
-  + csv:
+  + csv: https://github.com/rwepa/teaching-powerbi/blob/main/sales_wide_data.csv
 
 ## 第8章 Power Pivot 關聯式模型
 
