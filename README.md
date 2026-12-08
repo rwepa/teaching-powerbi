@@ -60,7 +60,7 @@
 
 ## 第7章 Power Query - 取消樞紐分析行 (Unpivot Columns／取消樞紐欄位)
 
-  + pdf:
+  + pdf: https://github.com/rwepa/teaching-powerbi/blob/main/Chapter7_unpivot_columns.pdf
   
   + csv: https://github.com/rwepa/teaching-powerbi/blob/main/sales_wide_data.csv
 
