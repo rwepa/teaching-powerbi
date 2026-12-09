@@ -64,9 +64,11 @@
   
   + csv: https://github.com/rwepa/teaching-powerbi/blob/main/sales_wide_data.csv
 
-## 第8章 Power Pivot 關聯式模型
+## 第8章 Gapminder 動態汽泡圖
 
-## 第9章 DAX (Data Analysis Expressions) 語言應用: 包括IF()、COUNTROWS()、FILTER()、CALCULATE()函數
+- Power Pivot 關聯式模型
 
-## 第10章 CALCULATE 函數應用
+- DAX (Data Analysis Expressions) 語言應用: 包括IF()、COUNTROWS()、FILTER()、CALCULATE()函數
+
+- CALCULATE 函數應用
 
