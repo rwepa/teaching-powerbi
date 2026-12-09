@@ -66,6 +66,8 @@
 
 ## 第8章 Gapminder 動態汽泡圖
 
+  + !()[https://github.com/rwepa/teaching-powerbi/blob/main/gapminder.gif]
+
 Power Pivot 關聯式模型
 
 DAX (Data Analysis Expressions) 語言應用: 包括IF()、COUNTROWS()、FILTER()、CALCULATE()函數
