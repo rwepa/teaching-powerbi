@@ -68,6 +68,9 @@
 
   + ![image](https://github.com/rwepa/teaching-powerbi/blob/main/gapminder.gif)
 
+  + pbix: https://github.com/rwepa/teaching-powerbi/blob/main/gapminder.pbix
+
+---
 Power Pivot 關聯式模型
 
 DAX (Data Analysis Expressions) 語言應用: 包括IF()、COUNTROWS()、FILTER()、CALCULATE()函數
