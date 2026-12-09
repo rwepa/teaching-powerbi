@@ -66,9 +66,9 @@
 
 ## 第8章 Gapminder 動態汽泡圖
 
-- Power Pivot 關聯式模型
+Power Pivot 關聯式模型
 
-- DAX (Data Analysis Expressions) 語言應用: 包括IF()、COUNTROWS()、FILTER()、CALCULATE()函數
+DAX (Data Analysis Expressions) 語言應用: 包括IF()、COUNTROWS()、FILTER()、CALCULATE()函數
 
-- CALCULATE 函數應用
+CALCULATE 函數應用
 
