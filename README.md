@@ -66,7 +66,7 @@
 
 ## 第8章 Gapminder 動態汽泡圖
 
-  + !()[https://github.com/rwepa/teaching-powerbi/blob/main/gapminder.gif]
+  + ![image](https://github.com/rwepa/teaching-powerbi/blob/main/gapminder.gif)
 
 Power Pivot 關聯式模型
 
