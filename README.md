@@ -73,6 +73,8 @@
 
   + csv: https://github.com/rwepa/DataDemo/blob/master/gapminder.csv
 
+  + pdf: https://github.com/rwepa/teaching-powerbi/blob/main/Chapter8_gapminder.pdf
+
 ---
 Power Pivot 關聯式模型
 
